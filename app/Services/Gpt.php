@@ -192,7 +192,7 @@ class Gpt {
         $memory = $this->buildConversationMemory($history);
 
         $parameters = [
-            'model' => 'gpt-5-mini',
+            'model' => 'gpt-6.1-terra',
             'reasoning' => [
                 'effort' => $useWebSearch ? 'low' : 'minimal',
             ],
