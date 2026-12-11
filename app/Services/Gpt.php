@@ -194,7 +194,7 @@ class Gpt {
         $parameters = [
             'model' => 'gpt-6.1-terra',
             'reasoning' => [
-                'effort' => $useWebSearch ? 'low' : 'minimal',
+                'effort' => $useWebSearch ? 'low' : 'low',
             ],
             'input' => array_merge($memory, [
                 [
