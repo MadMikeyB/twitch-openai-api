@@ -192,7 +192,7 @@ class Gpt {
         $memory = $this->buildConversationMemory($history);
 
         $parameters = [
-            'model' => 'gpt-6.1-terra',
+            'model' => 'gpt-6.1-luna',
             'reasoning' => [
                 'effort' => $useWebSearch ? 'low' : 'low',
             ],
